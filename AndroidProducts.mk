@@ -8,4 +8,5 @@ PRODUCT_MAKEFILES += \
     $(LOCAL_DIR)/fogos/fogos.mk \
     $(LOCAL_DIR)/onyx/onyx.mk \
     $(LOCAL_DIR)/topaz/topaz.mk \
-    $(LOCAL_DIR)/aston/aston.mk
+    $(LOCAL_DIR)/aston/aston.mk \
+    $(LOCAL_DIR)/astonc/astonc.mk
